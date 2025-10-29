@@ -16,11 +16,15 @@ public class AbstractDemo {
         cat.speak(); // Кот говорит: Мяу!
 
         Employee dev = new Developer("E01", "Иван", 50, 160);
-        dev.printInfo(); // выводит базовую информацию и зарплату
+        dev.printInfo(); // здесь выводится базовая информация и зарплата
     }
 }
 
+
+
 /* -------------- Абстрактный класс Shape и подклассы Circle, Rectangle -------------- */
+
+
 
 abstract class Shape {
     protected String color;
